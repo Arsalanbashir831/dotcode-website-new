@@ -42,6 +42,7 @@ export async function generateMetadata({ params }: Pick<Props, "params">): Promi
     keywords: meta.keywords,
     applicationName: "Dotcode Solutions",
     category: "Business software",
+    verification: { google: "wF5ufu28SKYFuHT0fIz2LcM24yx5MqMMuofht-dN7EE" },
     icons: {
       icon: [{ url: "/favicon.png", type: "image/png", sizes: "1254x1254" }],
       apple: [{ url: "/favicon.png", sizes: "1254x1254" }],
