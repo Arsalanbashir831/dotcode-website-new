@@ -180,7 +180,7 @@ const en = {
   footer: {
     tagline: "Complete business software for retail and wholesale.",
     byline: "Dotcode ERP by Dotcode Solutions.",
-    headquarters: "Headquarters: Lahore, Pakistan",
+    headquarters: "Office: Shop 40, P1 Floor, IT Tower Plaza, Gulberg 3, Lahore, Pakistan",
     operations: "Operations office: New Mexico, USA",
     product: "Product",
     company: "Company",
@@ -426,7 +426,7 @@ const ur: Dictionary = {
   footer: {
     tagline: "ریٹیل اور ہول سیل کے لیے مکمل بزنس سافٹ ویئر۔",
     byline: "Dotcode ERP، از Dotcode Solutions۔",
-    headquarters: "ہیڈ کوارٹر: لاہور، پاکستان",
+    headquarters: "ہیڈ کوارٹر: شاپ 40، P1 فلور، آئی ٹی ٹاور پلازہ، گلبرگ 3، لاہور، پاکستان",
     operations: "آپریشنز آفس: نیو میکسیکو، امریکہ",
     product: "پروڈکٹ",
     company: "کمپنی",

@@ -33,6 +33,7 @@ export const siteEntityGraph = {
       email: "info@dotcodesolutions.com",
       address: {
         "@type": "PostalAddress",
+        streetAddress: "Shop 40, P1 Floor, IT Tower Plaza, Gulberg 3",
         addressLocality: "Lahore",
         addressCountry: "PK",
       },

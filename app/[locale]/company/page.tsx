@@ -85,7 +85,7 @@ const content: Record<Locale, {
       {
         tag: "Product and delivery",
         title: "Dotcode Pakistan Branch",
-        location: "Lahore, Pakistan",
+        location: "Shop 40, P1 Floor, IT Tower Plaza, Gulberg 3, Lahore, Pakistan",
         body: "The Dotcode Pakistan Branch is where the platform is built and delivered. Registered in Pakistan as Dotcode (SMC-Private) Limited, the Lahore team works across product engineering, setup, data transfer, team training and ongoing customer support.",
         points: ["Product engineering and development", "Setup, data transfer and training", "Day-to-day customer support"],
       },
@@ -144,7 +144,7 @@ const content: Record<Locale, {
       {
         tag: "پروڈکٹ اور سروس",
         title: "Dotcode پاکستان برانچ",
-        location: "لاہور، پاکستان",
+        location: "شاپ 40، P1 فلور، آئی ٹی ٹاور پلازہ، گلبرگ 3، لاہور، پاکستان",
         body: "Dotcode پاکستان برانچ وہ جگہ ہے جہاں پلیٹ فارم بنایا اور فراہم کیا جاتا ہے۔ پاکستان میں Dotcode (SMC-Private) Limited کے نام سے رجسٹرڈ، لاہور کی ٹیم پروڈکٹ انجینئرنگ، سیٹ اپ، ڈیٹا کی منتقلی، ٹیم ٹریننگ اور مسلسل کسٹمر سپورٹ پر کام کرتی ہے۔",
         points: ["پروڈکٹ انجینئرنگ اور ڈیولپمنٹ", "سیٹ اپ، ڈیٹا کی منتقلی اور ٹریننگ", "روزمرہ کسٹمر سپورٹ"],
       },
